@@ -7,7 +7,7 @@ This attribute is an array if array where the first level correspond to each lin
 
 Here is an example to listen for data change :
 ```javascript
-  var exp = document.getElementFromId("experiment");
+  var exp = document.getElementById("experiment");
   exp.addEventListener("data_loaded", function(event) {
     for (let row of event.data) {
       console.log(row);
